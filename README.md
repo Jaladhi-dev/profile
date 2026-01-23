@@ -35,15 +35,18 @@ Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experi
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
 **Flutter Expertise:**
 - 🎯 Riverpod & BLoC Pattern
+- 🏛️ Clean Architecture
+- 💾 Local DB - SharedPreferences, Hive, SQLite
 - ✨ Animations & Transitions
-- 🌍 Localization & Internationalization
+- 🌍 Localization - LTR & RTL
 - 📱 Responsive UI Design
-- 🎨 Material UI 3
-- 🔥 Firebase Integration
+- 🎨 Material UI 3 (Flutter Material 3)
+- 🔥 Firebase & Supabase Integration
 - 📊 Firebase Crashlytics
 - 🔔 Push Notifications
 - 🌐 HTTP/Dio
@@ -76,12 +79,13 @@ Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experi
 ![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white)
 
 ### Additional Technical Exposure
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-*Flutter Web | Flutter Desktop | ReactJS | GoLang | MongoDB | SQL | PostgreSQL*
+*Python | FastAPI | GoLang | MongoDB | Supabase | SQL | PostgreSQL | ReactJS*
 
 ---
 
