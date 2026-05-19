@@ -5,7 +5,7 @@
 ### Flutter Developer | Mobile App Specialist
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jd-patel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=google-chrome)](https://jaladhi-dev.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=google-chrome)](https://jaladhipatel.in/)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jaladhi.dev@gmail.com)
 
 </div>
@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experi
 - 🌱 Actively exploring advanced Flutter architectures and cross-platform development to optimize mobile applications.
 - 👯 Open to collaborating on exciting open-source Flutter projects that drive innovation and enhance user experiences.
 - 💬 Feel free to reach out to discuss anything related to Flutter development, Mobile technologies, or App development strategies.
-- 📫 How to reach me: [Email](mailto:jaladhi.dev@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jd-patel) | [Portfolio](https://jaladhi-dev.github.io/portfolio/)
+- 📫 How to reach me: [Email](mailto:jaladhi.dev@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jd-patel) | [Portfolio](https://jaladhipatel.in/)
 
 ---
 
@@ -96,7 +96,7 @@ Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experi
 I'm always interested in hearing about new projects and opportunities!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jd-patel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://jaladhi-dev.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://jaladhipatel.in/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaladhi.dev@gmail.com)
 
 </div>
