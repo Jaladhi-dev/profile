@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Jaladhi
 
-### Flutter Developer | Mobile App Specialist
+### Flutter Developer | Cross-Platform Mobile Application Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jd-patel)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=google-chrome)](https://jaladhipatel.in/)
@@ -14,78 +14,89 @@
 
 ## 🚀 About Me
 
-Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experience** in designing, developing, and maintaining mobile applications. With a strong background in mobile development, I strive to deliver seamless user experiences through clean and efficient code.
+Flutter Developer with **5+ years of experience** building high-performance cross-platform mobile apps for Android and iOS. 
 
-- Full Time
-- Part Time
-- Contract
-
-## 🚀 More About Me
-
-- 🌱 Actively exploring advanced Flutter architectures and cross-platform development to optimize mobile applications.
-- 👯 Open to collaborating on exciting open-source Flutter projects that drive innovation and enhance user experiences.
-- 💬 Feel free to reach out to discuss anything related to Flutter development, Mobile technologies, or App development strategies.
-- 📫 How to reach me: [Email](mailto:jaladhi.dev@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jd-patel) | [Portfolio](https://jaladhipatel.in/)
+- 📱 Delivered **10+ production applications** across quick-commerce, healthcare, wellness, and real estate.
+- 🏛️ Proficient in **Clean Architecture**, reactive state management (**BLoC & Riverpod**), and performance optimization.
+- 🚀 Experienced in end-to-end store release management on **Google Play Console** and **Apple App Store Connect**.
+- 🤖 Leveraging **AI-accelerated engineering** tools for prompt-driven architecture, refactoring, and rapid prototyping.
 
 ---
 
 ## 💻 Technical Skills
 
-### Core Technologies
+### 📱 Mobile & Core Architecture
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+
+- **State Management:** BLoC, Riverpod, Reactive State Management
+- **Architecture & Design:** Clean Architecture, SOLID Principles, Responsive UI Design, Animations & Transitions
+- **Data & Storage:** Hive, SQLite, SharedPreferences
+- **Networking:** Dio, HTTP, GraphQL, RESTful APIs, WebSocket
+- **Internationalization & Performance:** Localization (LTR & RTL), Profiling & Performance Optimization
+
+---
+
+### 🚀 Deployment & Store Release Management
+![Google Play](https://img.shields.io/badge/Google_Play_Console-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+![App Store Connect](https://img.shields.io/badge/App_Store_Connect-0D96F6?style=for-the-badge&logo=apple&logoColor=white)
+![TestFlight](https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=testflight&logoColor=white)
+
+- Google Play Console & Apple App Store Connect configuration
+- Internal & Closed Testing Tracks, TestFlight distribution
+- Versioning strategies & production release lifecycle management
+
+---
+
+### 🤖 AI-Accelerated Engineering
+- AI-Assisted Software Development & Copilot Workflows
+- Prompt-Driven Architecture & Code Refactoring
+- AI-Augmented Unit & Integration Testing
+- Rapid Feature Prototyping
+
+---
+
+### ☁️ Backend, Cloud & APIs
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-**Flutter Expertise:**
-- 🎯 Riverpod & BLoC Pattern
-- 🏛️ Clean Architecture
-- 💾 Local DB - SharedPreferences, Hive, SQLite
-- ✨ Animations & Transitions
-- 🌍 Localization - LTR & RTL
-- 📱 Responsive UI Design
-- 🎨 Material UI 3 (Flutter Material 3)
-- 🔥 Firebase & Supabase Integration
-- 📊 Firebase Crashlytics
-- 🔔 Push Notifications
-- 🌐 HTTP/Dio
-- 📱 Android & iOS Development
+- **Firebase Ecosystem:** Authentication, Cloud Firestore, Cloud Messaging (FCM), Crashlytics
+- **BaaS & DBs:** Supabase, RESTful APIs, WebSocket real-time communication
 
-### Third-Party Integrations
+---
+
+### 🔌 Integrations & Third-Party SDKs
 ```
-✓ Sentry Error Tracking          ✓ Amplitude Event Analytics
-✓ Google Ads Integration          ✓ Biometric/FaceID Authentication
-✓ Stepcounter/Pedometer          ✓ POS/Invoice Printing
-✓ Video Calling (100ms, Zoom, Agora)
-✓ Phrase Localization            ✓ Google Health Connect
+✓ Observability:       Sentry Error Tracking, Amplitude Analytics
+✓ Real-Time Comms:     Agora, 100ms, Zoom (Audio/Video Calling)
+✓ Health & Fitness:    Google Health Connect, Apple HealthKit, Step Counter / Pedometer
+✓ Payments & Hardware: POS / Invoice Printing, Payment Gateways (KNET, etc.)
+✓ Security & Ads:      Biometric Auth (Fingerprint / FaceID), Push Notifications, Google Ads
 ```
 
-### Version Control & Tools
+---
+
+### 🛠️ Version Control & Design Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)
 ![BitBucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
-
-### Task Management Tools
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
-![ZOHO](https://img.shields.io/badge/ZOHO-C8202E?style=for-the-badge&logo=zoho&logoColor=white)
-![Clickup](https://img.shields.io/badge/Clickup-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
-
-### Design Tools
-
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white)
 
-### Additional Technical Exposure
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
-*Python | FastAPI | GoLang | MongoDB | Supabase | SQL | PostgreSQL | ReactJS*
+### 👥 Project Management & Leadership
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
+![ZOHO](https://img.shields.io/badge/ZOHO-C8202E?style=for-the-badge&logo=zoho&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
+
+- Technical Team Leadership & Sprint Planning (Agile/Scrum)
+- Code Reviews, Architecture Best Practices & Developer Mentorship
 
 ---
 
@@ -93,12 +104,10 @@ Welcome to my GitHub profile! I am a Flutter Developer with **5+ years of experi
 
 <div align="center">
 
-I'm always interested in hearing about new projects and opportunities!
+I'm always interested in hearing about new projects, mobile architecture discussions, and opportunities!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jd-patel)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://jaladhipatel.in/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaladhi.dev@gmail.com)
 
 </div>
-
-
